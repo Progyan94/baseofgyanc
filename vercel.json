@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "rewrites": [
+    {
+      "source": "/api/flows/:path*",
+      "destination": "/api/genkit?path=:path*"
+    }
+  ]
+}
